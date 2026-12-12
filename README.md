@@ -104,7 +104,3 @@ Open `http://localhost:5173` to see the app running locally.
 **Nandani Singh**
 
 - GitHub: (https://github.com/NandaniSigh27)
-
-## License
-
-Released under the [MIT License](LICENSE).
