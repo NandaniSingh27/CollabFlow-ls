@@ -1,7 +1,7 @@
 # CollabFlow
 
-[![Live Demo](https://img.shields.io/badge/demo-live-success)](YOUR_NEW_VERCEL_URL)
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![Live Demo](https://img.shields.io/badge/demo-live-success)](collab-flow-ls.vercel.app)
+
 
 A real-time collaborative whiteboard with a built-in drawing game. Suited to teaching, interviews, brainstorming and casual multiplayer play.
 
